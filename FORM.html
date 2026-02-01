@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="SMARTgloceries Order Form">
+    <meta name="author" content="SMARTgloceries Team">
+    <title>Order Form | SMARTgloceries</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <h1>SMARTgloceries</h1>
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="about.html">About</a> |
+        <a href="services.html">Products</a> |
+        <a href="contact.html">Contact</a> |
+        <a href="FORM.html">FORM</a>
+        <a href="media.html">Media</a>
+    </nav>
+    <hr>
+</header>
+
+<main>
+
+<section>
+    <h2>Place Your Order</h2>
+
+    <form action="#" method="post">
+
+        <!-- Customer Information -->
+        <fieldset>
+            <legend>Customer Information</legend>
+
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required pattern="[0-9]{10}"><br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- Order Details -->
+        <fieldset>
+            <legend>Order Details</legend>
+
+            <label for="product">Product Name:</label>
+            <input type="text" id="product" name="product" list="productlist" required>
+            <datalist id="productlist">
+                <option value="Banana">
+                <option value="Spinach">
+                <option value="Milk">
+                <option value="Frozen Pizza">
+                <option value="Orange Juice">
+            </datalist><br><br>
+
+            <label for="category">Category:</label>
+            <select id="category" name="category" required>
+                <option value="">--Select--</option>
+                <optgroup label="Fresh">
+                    <option value="fruits">Fruits</option>
+                    <option value="vegetables">Vegetables</option>
+                </optgroup>
+                <optgroup label="Dairy & Frozen">
+                    <option value="dairy">Dairy Products</option>
+                    <option value="frozen">Frozen & Ready Meals</option>
+                </optgroup>
+                <option value="drinks">Drinks</option>
+            </select><br><br>
+
+            <label for="quantity">Quantity:</label>
+            <input type="number" id="quantity" name="quantity" min="1" max="100" required><br><br>
+
+            <label for="delivery">Delivery Address:</label><br>
+            <textarea id="delivery" name="delivery" rows="4" cols="50" required></textarea><br><br>
+
+            <label for="time">Preferred Delivery Time:</label>
+            <input type="time" id="time" name="time"><br><br>
+
+            <label for="payment">Payment Method:</label><br>
+            <input type="radio" id="cash" name="payment" value="cash" checked>
+            <label for="cash">Cash</label>
+            <input type="radio" id="mobile" name="payment" value="mobile">
+            <label for="mobile">Mobile Money</label><br><br>
+
+            <label for="subscribe">Subscribe to Newsletter:</label>
+            <input type="checkbox" id="subscribe" name="subscribe" value="yes"><br><br>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Submission -->
+        <fieldset>
+            <legend>Submit Order</legend>
+            <button type="submit">Place Order</button>
+            <button type="reset">Reset Form</button>
+        </fieldset>
+
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <hr>
+    <p>&copy; 2026 SMARTgloceries. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
